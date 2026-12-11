@@ -40,8 +40,8 @@ solution file:
 and the long [index page][osgindex] with its 268 projects.
 
 
-  [status]: https://github.com/jecaro/bigball/actions
-  [status-png]: https://github.com/jecaro/bigball/workflows/CI/badge.svg
+  [status]: https://github.com/jecaro/bigball/actions/workflows/nix-build.yml
+  [status-png]: https://github.com/jecaro/bigball/actions/workflows/nix-build.yml/badge.svg
   [vis]: https://visjs.org/
   [osgindex]: docs/osgindex.png
   [osg]: http://www.openscenegraph.org/
